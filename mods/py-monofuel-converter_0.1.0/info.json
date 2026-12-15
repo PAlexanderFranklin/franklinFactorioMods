@@ -1,0 +1,15 @@
+{
+  "name": "py-monofuel-converter",
+  "version": "0.1.0",
+  "title": "Pyanodons Monofuel Converter",
+  "author": "Custom",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "? pypetroleumhandling",
+    "? pyalienlife",
+    "? pyalternativeenergy",
+    "? pypostprocessing"
+  ],
+  "description": "Converts any combustible fluid into Fuel Oil at 100% energy efficiency."
+}
