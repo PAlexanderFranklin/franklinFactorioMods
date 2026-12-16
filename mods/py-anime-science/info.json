@@ -1,10 +1,10 @@
 {
   "name": "py-anime-science",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Py Anime Science Packs",
   "author": "You",
   "factorio_version": "2.1",
-  "description": "Custom anime icons for Py science packs.",
+  "description": "Converts the graphics for science packs in the Pyanodons overhaul to anime characters.\n\nI do not own any of the art included in this mod; most of the characters I got by googling either chibi artwork for them or shots from the show. Futaba in particular was a piece of fanart that I color-corrected back to her original colors.",
   "dependencies": [
     "? pycoalprocessing",
     "? pyindustry",

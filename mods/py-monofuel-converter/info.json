@@ -1,6 +1,6 @@
 {
   "name": "py-monofuel-converter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "title": "Pyanodons Monofuel Converter",
   "author": "Custom",
   "factorio_version": "2.1",
@@ -11,5 +11,5 @@
     "? pyalternativeenergy",
     "? pypostprocessing"
   ],
-  "description": "Converts any combustible fluid into Fuel Oil at 100% energy efficiency."
+  "description": "This is an unofficial addon for pyanodons that allows converting any fluid fuel to a single type so that they can all be used for every building in your factory. The building voids burnable fluid at 10k per second, and produces an equivalent fuel value of fuel oil. It has the pressure pump graphics under petroleum handling. "
 }
