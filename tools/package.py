@@ -20,3 +20,5 @@ def package_mod(mod_dir: Path, dist_dir: Path) -> Path:
 if __name__ == "__main__":
     out = package_mod(Path("mods/py-monofuel-converter"), Path("dist"))
     print(f"Built {out}")
+    out = package_mod(Path("mods/py-anime-science"), Path("dist"))
+    print(f"Built {out}")
