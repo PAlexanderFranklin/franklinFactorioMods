@@ -11,7 +11,7 @@ def package_mod(mod_dir: Path, dist_dir: Path) -> Path:
 
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
         for file_path in sorted(mod_dir.rglob("*")):
-            if file_path.is_file() and not file_path.name.startswith("."):
+            if file_path.is_file() and not file_path.name.startswith(".") and not file_path.name.endswith(".py"):
                 arcname = Path(archive_stem) / file_path.relative_to(mod_dir)
                 zf.write(file_path, arcname)
 
